@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership Page</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <div class="main-content">
+
+        <header id="about" class="banner">
+            <img src="banner.jpg" alt="Students exercising outdoors">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train Together, Stay Active, Build Your Best Self at UMT</p>
+            </div>
+        </header>
+
+        <section class="about-section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is the official student fitness and wellness club at Universiti Malaysia Terengganu.
+                We organize weekly group workouts, campus fun runs, strength training clinics, and nutrition
+                workshops designed for all fitness levels.
+            </p>
+        </section>
+
+        <!-- Coach Profile Card Section -->
+        <section id="coach" class="section">
+            <h2>Meet Our Head Coach</h2>
+            <div class="profile-card">
+                <img src="coach.jpg" alt="Coach Daniel Hakim" class="profile-img">
+                <h3>Coach Daniel Hakim</h3>
+                <p class="title">Certified Strength &amp; Conditioning Trainer</p>
+                <p class="desc">
+                    With 6 years of collegiate athletic coaching experience, Coach Daniel specializes in
+                    functional fitness, endurance training, and injury-free beginner workouts.
+                </p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+                <button type="button" class="contact-btn" id="contact-coach">Contact</button>
+            </div>
+        </section>
+
+        <!-- Form on Image with Dynamic Progress Bar -->
+        <section id="join" class="join-section">
+            <div class="form-wrapper">
+                <h2>Join KampusFit Today</h2>
+
+                <!-- Progress Bar -->
+                <div class="progress-label">Form Completion: <span id="progress-text">0%</span></div>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <p id="ready-msg" class="ready-msg"></p>
+
+                <!-- Membership Sign-up Form -->
+                <form id="membership-form" class="signup-form">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" class="form-field" placeholder="e.g., Aina Sofea" required>
+
+                    <label for="email">Student E-mail</label>
+                    <input type="email" id="email" name="email" class="form-field" placeholder="e.g., s12345@ocean.umt.edu.my" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="form-field" placeholder="e.g., 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" class="form-field" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="running">Campus Fun Run &amp; Cardio</option>
+                        <option value="strength">Strength &amp; Conditioning</option>
+                        <option value="hiit">HIIT &amp; Bodyweight Circuit</option>
+                        <option value="yoga">Mobility &amp; Recovery</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Submit Membership</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
