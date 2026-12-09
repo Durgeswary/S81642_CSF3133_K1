@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera | Creative Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+
+  <!-- Side Navigation -->
+  <nav class="sidenav" id="sidenav" aria-label="Primary Navigation">
+    <a href="#hero">Home</a>
+    <a href="#slideshow">Gallery</a>
+    <a href="#profile">Profile</a>
+    <a href="#skills">Skills</a>
+    <a href="#faq">FAQ</a>
+    <a href="#login">Member Access</a>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+
+    <!-- Transparent Image Text -->
+    <header id="hero" class="hero-section">
+      <div class="transparent-overlay">
+        <h1>Designing the Future of the Web</h1>
+        <p>Interactive Front-End Development &amp; UI/UX Engineering</p>
+      </div>
+    </header>
+
+    <!-- Automatic Slideshow -->
+    <section id="slideshow" class="section">
+      <h2>Featured Projects</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=1200&q=80" alt="E-Commerce Web App Project Interface" />
+          <div class="caption">E-Commerce Platform Redesign</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Cloud Analytics Dashboard Charts" />
+          <div class="caption">Cloud Analytics Dashboard</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=80" alt="Responsive Mobile Interface Mockup" />
+          <div class="caption">Responsive Portfolio System</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile Card -->
+    <section id="profile" class="section">
+      <h2>About Me</h2>
+      <div class="profile-card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Alex Rivera portrait" class="profile-img" />
+        <h3>Alex Jordan</h3>
+        <p class="title">Lead Front-End Developer</p>
+        <p class="bio">Passionate about building clean, accessible, and interactive web applications using modern HTML, CSS, and JavaScript.</p>
+        <div class="social-icons">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter or X"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Progress Bar -->
+    <section id="skills" class="section">
+      <h2>Technical Proficiency</h2>
+      <div class="progress-wrapper">
+        <p>HTML5 &amp; Semantic Markup</p>
+        <div class="progress-container">
+          <div class="progress-bar" data-target="95">0%</div>
+        </div>
+
+        <p>CSS3, Flexbox &amp; Grid</p>
+        <div class="progress-container">
+          <div class="progress-bar" data-target="90">0%</div>
+        </div>
+
+        <p>JavaScript (ES6+ &amp; DOM)</p>
+        <div class="progress-container">
+          <div class="progress-bar" data-target="85">0%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collapsible Section -->
+    <section id="faq" class="section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="accordion">
+        <button type="button" class="collapsible" aria-expanded="false">What services do you offer?</button>
+        <div class="collapsible-content">
+          <p>I specialize in responsive website design, front-end web development, and interactive UI prototyping.</p>
+        </div>
+
+        <button type="button" class="collapsible" aria-expanded="false">Are you available for freelance projects?</button>
+        <div class="collapsible-content">
+          <p>Yes! Feel free to sign in below or connect via social media to discuss timelines and project scope.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form -->
+    <section id="login" class="form-bg-section">
+      <form class="overlay-form" id="loginForm">
+        <h2>Client Portal Login</h2>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required />
+
+        <button type="submit" class="btn-submit">Sign In</button>
+        <p id="formMessage" class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
