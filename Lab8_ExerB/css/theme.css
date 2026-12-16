@@ -1,0 +1,138 @@
+/* CSS Custom Properties (Bootstrap 5 Theme Overrides) */
+:root {
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: 'Inter', Arial, sans-serif;
+  --bs-body-color: #1E1B4B;
+  --tz-dark: #1E1633;
+  --tz-accent: #FBBF24;
+  --tz-accent-hover: #F59E0B;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.section-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.75rem;
+}
+
+.section-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--tz-accent);
+  border-radius: 2px;
+}
+
+/* Navigation Bar & Active State */
+.navbar {
+  background-color: var(--bs-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #FFFFFF;
+}
+
+/* Highlighted active navigation link */
+.navbar .nav-link.active {
+  color: var(--tz-accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--tz-accent);
+}
+
+/* Hero Header Section */
+.hero-banner {
+  background-image: linear-gradient(135deg, #2E1065 0%, #5B21B6 100%);
+  background-size: cover;
+  background-position: center;
+  color: #FFFFFF;
+}
+
+.hero-card {
+  background-color: rgba(17, 12, 36, 0.65);
+}
+
+/* Branded Buttons */
+.btn-primary {
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: #4C1D95;
+  --bs-btn-hover-border-color: #4C1D95;
+}
+
+.btn-accent {
+  background-color: var(--tz-accent);
+  border-color: var(--tz-accent);
+  color: #1E1B4B;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: var(--tz-accent-hover);
+  border-color: var(--tz-accent-hover);
+  color: #1E1B4B;
+}
+
+/* Product Cards & Visual Gradients */
+.card {
+  border-radius: 10px;
+  border: 1px solid #E5E7EB;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.product-img-area {
+  height: 170px;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-grad-1 {
+  background-image: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.product-grad-2 {
+  background-image: linear-gradient(135deg, #F59E0B 0%, #7C3AED 100%);
+}
+
+.product-grad-3 {
+  background-image: linear-gradient(135deg, #93C5FD 0%, #1E1B4B 100%);
+}
+
+.price-tag {
+  color: var(--bs-primary);
+  font-size: 1.05rem;
+}
+
+/* Footer Styling */
+.site-footer {
+  background-color: var(--tz-dark);
+  color: #FFFFFF;
+}
